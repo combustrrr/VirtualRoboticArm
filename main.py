@@ -187,7 +187,7 @@ def _print_header():
     print("=" * 60)
     print("PUMA 560 VIRTUAL ROBOTIC ARM")
     print("=" * 60)
-    print("Streamlit-driven digital twin with cinematic 3D rendering")
+    print("Streamlit educational simulator using the adapted Virtual Labs model")
     print()
 
 

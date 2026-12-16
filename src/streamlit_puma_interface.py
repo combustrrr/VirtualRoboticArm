@@ -35,7 +35,7 @@ from app.workspace import (
 )
 
 st.set_page_config(
-    page_title="PUMA 560 Digital Twin",
+    page_title="PUMA 560 Educational Simulator",
     page_icon="P560",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -127,7 +127,7 @@ def _render_header_and_sidebar() -> None:
     # Header with navigation
     col1, col2 = st.columns([3, 1])
     with col1:
-        st.title("PUMA 560 Digital Twin - IIT KGP Virtual Labs Integration")
+        st.title("PUMA 560 Educational Simulator - IIT KGP Virtual Labs Integration")
         st.markdown("*Professional-grade robotic simulation with real-time kinematics*")
     with col2:
         if st.button("Reset Robot"):
@@ -481,7 +481,8 @@ def _render_velocity_charts(df: pd.DataFrame) -> None:
 
 def _render_energy_analysis_chart(df: pd.DataFrame) -> None:
     """Render energy consumption analysis."""
-    st.markdown("**Energy Consumption Analysis**")
+    st.markdown("**Relative Motion-Energy Proxy**")
+    st.caption("Weighted joint-velocity indicator in arbitrary units; not measured energy or electrical power.")
     fig_energy = go.Figure()
     fig_energy.add_trace(go.Scatter(
         x=df['time'], y=df['energy'],
@@ -490,7 +491,7 @@ def _render_energy_analysis_chart(df: pd.DataFrame) -> None:
     ))
     
     fig_energy.update_layout(
-        title="Estimated Energy Consumption",
+        title="Relative Motion-Energy Proxy",
         xaxis_title="Time (s)", yaxis_title="Energy Proxy (arbitrary units)",
         height=400
     )
@@ -499,11 +500,11 @@ def _render_energy_analysis_chart(df: pd.DataFrame) -> None:
     # Energy statistics
     col1, col2, col3 = st.columns(3)
     with col1:
-        st.metric("Total Energy", f"{df['energy'].sum():.1f}")
+        st.metric("Sum of Proxy Samples", f"{df['energy'].sum():.1f}")
     with col2:
-        st.metric("Average Power", f"{df['energy'].mean():.2f}")
+        st.metric("Mean Proxy Value", f"{df['energy'].mean():.2f}")
     with col3:
-        st.metric("Peak Power", f"{df['energy'].max():.2f}")
+        st.metric("Peak Proxy Value", f"{df['energy'].max():.2f}")
 
 
     # Workspace Analysis Section
