@@ -59,3 +59,9 @@ previously tracked virtual environment was removed from Git tracking.
 The original report/manuscript and bibliography are academic project artifacts,
 not evidence of a peer-reviewed publication or physical validation. Public
 repository visibility is preserved; source/code/asset rights remain component-specific.
+
+## Public project overview and QR card
+
+Read the [public project overview](https://combustrrr.github.io/project-overviews/puma-560/) or use the
+[QR card and downloadable summary](docs/portfolio/README.md). Source-code
+visibility, application licences and third-party rights remain unchanged.
