@@ -10,8 +10,7 @@ The unresolved per-file questions are: (1) the applicable licence for the exact
 older scene/controller revision; (2) whether images/logos/content are covered
 by CC BY-NC-SA 4.0, 3.0 or separate terms; (3) the correct font notices;
 (4) the appropriate attribution and source offer for a modified Streamlit
-integration. Publisher contact details are reference information only. No active outreach
-or permission request is maintained here, and no additional permission is claimed.
+integration. Publisher contact details are reference information only. No additional
+permission or approval is claimed.
 
 No extra permission is recorded as granted. No Gmail integration is used.
-
