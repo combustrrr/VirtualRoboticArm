@@ -42,6 +42,12 @@ st.set_page_config(
 )
 
 
+st.sidebar.markdown(
+    "[Application source (AGPL-3.0)](https://github.com/combustrrr/VirtualRoboticArm)"
+    " | [External model credits](https://github.com/combustrrr/VirtualRoboticArm/blob/master/NOTICE)"
+)
+
+
 configure_logging("streamlit_app")
 LOGGER = get_logger(__name__)
 

@@ -1,0 +1,25 @@
+Virtual Robotic Arm - PUMA 560 Educational Simulator
+
+Original Python application integration and modifications:
+Copyright (c) 2025 Sarthak Kulkarni, released under GNU AGPL version 3.
+Recorded coding-agent authorship and contributor history are preserved.
+
+The adapted PUMA scene/controller and simulation assets are NOT original work
+by Sarthak Kulkarni. Original experiment: Mechanisms and Robotics Lab,
+Indian Institute of Technology Kharagpur / Virtual Labs.
+Subject matter expert: Prof. C S Kumar.
+Named upstream contributors: Ujjal Dey (developer), Pabitra Kumar Jana and
+Aditya Kameswara Rao Nandula (integration).
+
+Original experiment:
+https://mr-iitkgp.vlabs.ac.in/exp/forward-kinematics/
+Original source and AGPL-3.0 licence:
+https://github.com/virtual-labs/exp-forward-kinematics-iitkgp
+
+The adaptation integrates the scene with Streamlit joint controls and project
+analytics. It does not claim invention or sole authorship of the upstream scene,
+robot design, Denavit-Hartenberg method, Three.js or other dependencies.
+
+Images, logos, fonts, vendor libraries, reports and mirrored/cache files retain
+separate third-party ownership. Root AGPL code licensing does not relicense those
+assets. See LICENSES.md, THIRD_PARTY_NOTICES.md and upstream notices.

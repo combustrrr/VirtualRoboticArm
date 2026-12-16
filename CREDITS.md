@@ -40,3 +40,7 @@ The project's own application integration and educational visualizations are
 distinct from those external components. The portfolio page republishes only
 a text summary, credits and original QR card, not the Virtual Labs mirror or
 the academic manuscript.
+
+## Named upstream creators and current code licence
+
+The adapted visual model is **not Sarthak's original work**. The canonical experiment credits Prof. C S Kumar, Ujjal Dey, Pabitra Kumar Jana and Aditya Kameswara Rao Nandula. Its source repository is [virtual-labs/exp-forward-kinematics-iitkgp](https://github.com/virtual-labs/exp-forward-kinematics-iitkgp), whose root licence is AGPL-3.0. The original application code now uses AGPL version 3; assets/fonts/vendor libraries keep separate terms. See NOTICE, LICENSES.md and docs/PERMISSIONS.md.

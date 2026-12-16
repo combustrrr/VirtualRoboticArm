@@ -1,0 +1,17 @@
+[
+  {
+    "file": "Three.js-r70-MIT.txt",
+    "source": "https://github.com/mrdoob/three.js/blob/r70/LICENSE",
+    "sha": "47675018ee48f998b8062a79b9bcd304bea698af"
+  },
+  {
+    "file": "Plotly.js-1.55.1-MIT.txt",
+    "source": "https://github.com/plotly/plotly.js/blob/v1.55.1/LICENSE",
+    "sha": "c78d61d94c72fe73c13d9885452d570e9202693e"
+  },
+  {
+    "file": "math.js-3.2.0-Apache-2.0.txt",
+    "source": "https://github.com/josdejong/mathjs/blob/v3.2.0/LICENSE",
+    "sha": "ea2712c09fefba52a44cd9139821af2bf54bb22b"
+  }
+]

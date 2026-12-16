@@ -25,3 +25,8 @@ licence applicability for the bundled mirror remains to be established. No
 blanket MIT relicensing, institutional endorsement or new mirror redistribution
 is claimed. The public portfolio page includes only text, source references and
 an original QR card, with no copied runtime/model assets or manuscript.
+
+
+## Licence follow-up - 16 December 2026
+
+Current code licence: AGPL version 3 (application code; separate external asset terms). This supersedes the earlier no-code-licence snapshot where applicable. Contributor history, external copyright notices and permission-pending asset exclusions remain. Read LICENSE, LICENSES.md and CREDITS.md. No third-party permission is represented as granted merely by adding this licence.
