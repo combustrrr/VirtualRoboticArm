@@ -1,5 +1,7 @@
 # Virtual Robotic Arm — PUMA 560 Educational Simulator
 
+**Application code: GNU AGPL version 3. The adapted PUMA model/scene is external IIT Kharagpur / Virtual Labs work, not our original model.** Assets/fonts/vendor libraries have separate terms; see [NOTICE](NOTICE) and [LICENSES.md](LICENSES.md).
+
 A Python/Streamlit educational simulator for exploring a six-joint PUMA 560 model.
 The project integrates an externally developed IIT Kharagpur Virtual Labs /
 Three.js scene with Python kinematics, interaction and visualization code.
