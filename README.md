@@ -70,4 +70,4 @@ visibility, application licences and third-party rights remain unchanged.
 
 ## Source licence and external ownership
 
-Application source is [GNU AGPL version 3](LICENSE), with upstream IIT Kharagpur/Virtual Labs attribution in [NOTICE](NOTICE). The scene/model and bundled external assets are **not original work by Sarthak**. Images, fonts and vendor libraries are not relicensed by this code grant; exact older asset terms are being clarified. Read [LICENSES.md](LICENSES.md) and [permission contacts](docs/PERMISSIONS.md) before redistributing the full bundle.
+Application source is [GNU AGPL version 3](LICENSE), with upstream IIT Kharagpur/Virtual Labs attribution in [NOTICE](NOTICE). The scene/model and bundled external assets are **not original work by Sarthak**. Images, fonts and vendor libraries are not relicensed by this code grant; exact older asset terms remain unverified. Read [LICENSES.md](LICENSES.md) and [permission contacts](docs/PERMISSIONS.md) before redistributing the full bundle.

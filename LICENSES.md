@@ -15,7 +15,7 @@ remain intact; Sarthak's notice covers only his original code/modifications.
 
 | Paths/components | Original source/owner | Terms and action |
 | --- | --- | --- |
-| PUMA scene, controller, axis and transformation scripts inside `assets/models/puma560_vlab_mirror/` | IIT Kharagpur / Virtual Labs; named contributors in NOTICE | Adapted external source. Canonical upstream root has AGPL-3.0; exact old mirrored revision/content coverage is being clarified with upstream. Not original Sarthak work. |
+| PUMA scene, controller, axis and transformation scripts inside `assets/models/puma560_vlab_mirror/` | IIT Kharagpur / Virtual Labs; named contributors in NOTICE | Adapted external source. Canonical upstream root has AGPL-3.0; exact old mirrored revision/content coverage remains unverified for the old mirrored revision. Not original Sarthak work. |
 | Three.js r70, TrackballControls and Detector | Three.js authors | MIT upstream terms; separate vendor notice, not a new copyright claim |
 | stats.js | Ricardo Cabello / stats.js authors | MIT upstream terms; preserve notices |
 | Plotly.js v1.55.1 | Plotly, Inc. | MIT as stated by bundled header; preserve upstream notice |
@@ -26,5 +26,5 @@ remain intact; Sarthak's notice covers only his original code/modifications.
 | Mirror/cache archives and reports containing external imagery | Their component owners | Not relicensed by the root code licence; omit from a cleared software-only release unless terms are verified. |
 
 Do not label the complete asset bundle MIT or claim that attribution grants
-permission. Requests and official contacts are recorded in docs/PERMISSIONS.md.
+permission. Publisher sources and unresolved per-file terms are recorded in docs/PERMISSIONS.md.
 No written clarification or additional permission has yet been received.
