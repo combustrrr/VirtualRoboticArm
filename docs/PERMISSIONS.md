@@ -15,3 +15,5 @@ allowed by the applicable licence. A contact is a routing point, not proof
 that the named person can grant every third-party right.
 
 No extra permission is recorded as granted. No Gmail integration is used.
+
+Clarification requested from the canonical maintainers: https://github.com/virtual-labs/exp-forward-kinematics-iitkgp/issues/16 . Status: submitted; no reply/extra permission received yet.
